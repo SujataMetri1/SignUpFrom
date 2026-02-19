@@ -1,0 +1,83 @@
+body {
+      margin: 0%;
+      padding: 10%;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      /* align-items: center; */
+      height: 100vh;
+      
+      background-image: url(data:image/webp;base64,UklGRn4EAABXRUJQVlA4IHIEAABwLQCdASoUAbQAPp1MnkwlpCatJDUq4aATiWlt5/m992n6/ufUApbBqCoslfBdKbWenqDvp+wH+fkrW7AVTunY/dqtMKeEgHTAnnJeqaHfbkBq2nFLU4wjGBkZqjsdfvQrZUkw2r/CqxhuMykT0qi1mD1/7rMmTh7UXkC5s+8c8rCKsnDq67mdedvW2nAUzG04+uo3OayQfKZXlLMbfg061FKkxlVOaeckojD2svIznSo5OAMPFwzHjimEwBLyA/KAMd6k7uBk9N9AGKiazwU675X3mooo/EjQ0KAq4YQ5ikkgARyVgN6mhrhRhpNM896guC0WdOgMb7LQnDloMvCX4Er6GtYSHo85P3dvGartOMM3pZAycQhjpRX7GkMnF0+461GvOE+HItX7zb/GSY85WQP9JS32GQrWS5r2JR+TWELlRbnmjmph8vlAT9ymUu00ern7jTdxxiN4/nrAzI1BdLQFgkBOntR3af50VdoG4UZsBYAA/vYvUcrhQK7TkTJVmgmEPN4Nn7lqOYIE3u08eTVt6/y8i9ELVrW2jn7+AuCePtusjvUvYql+NO0QNyguqOuxNOrYaIqVB+OEikV81MySqeMoaySi5oRdBvcKiZcrg1RmYn9k6UespVhDMzHjc6oxACN7UxqWpFZHGjw0ovkNSixaXIuWDbPCUrpA9ij7WnOlJqBmQkAX1enZbtukrUpaYioafgDjRWDPZVhHU+orbgRU4DMC3fVj5fB7JBXoNrjyalQSk9JriKO72USciEzzEN7wrPC771WGoS/Zpq3xzHldwIOrYiw+WV08chb/WuEnw+djjOLTFRbLHJQBwFIi8QM11HSlEX4sM012W5HCji45eV8cyFfLiNq5CVwvKsJC0Rns2T7FbqlrDEld13KW0RJBtWWbS9YHDoqqIVY7nr+T0hQP4PNiKxhcI/1PkK/fvAWBP0GOTcGTVUXG40JE5DDw7qIMbCD5D+zT1NbSGn5BA5g2HJbtEZ2B9WBcyR7vajYkKiu2TDzj8WFOFf25HqRHdRYCplV8tv41uI0SFUDu3c6lMUXEjivS7wWulkU3RsLWtq6yJDIAz2dyobY92kGxMyjLY5rkXO4+eQOvPSaMbS+PIFBC/Y6cxYnG/8JBT8xgvbSwmmy0iP1CjStLThTpVvoR2vDezzpN0mdQ63UzfZOIi7ciRcO/3WuwtiPtqa0zzh/yN2n3BwTs6ZLQfnEBvt9o3SadQKmzwtrJfcsM2vPIjn1Y9b/hqzOGKLZCFZky7MyTcKI2YZHNfroWoWl8/4veJtKTx1A00O3h4gsOhcxxBa9ddKSnOO/jLyitXVMYcdMIzPVsaxPttMQ3aILn2WwforoSF3Zg7YDpOJQjJTgmbt1Vm9scIgHoCmqwEPSPDLmHvt+Qsv3/4Qd+WYlP/hUZYA/oI+dduNo1FFV2RjQtoR0rWW0VeW2PSyZN5vBxvY6V8NmzgQLK/bQAE1+1oW7wWr0kmm6BNNRTlXs63p1qATlGazcQcAAA);
+    }
+
+
+    .form-container {
+      background-color: white;
+      border: 1px solid #800f6d;
+      padding: 30px;
+      border-radius: 10px;
+      width: 350px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+    }
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-bottom: 16px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #007BFF;
+      outline: none;
+    }
+    .checkbox-group {
+      margin-bottom: 0px;
+      display: flex;
+      align-items: baseline;
+      /* gap: 8px; */
+    }
+
+ 
+    .button-group {
+      display: flex;
+      justify-content:space-around;
+    }
+
+    button {
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: all-scroll;
+      font-size: 14px;
+    }
+
+    
+    .submit {
+      background-color: #007BFF;
+      color: white;
+      border: none;
+    }
+
+    .reset{
+      background-color: white;
+      border: 1px solid gray;
+      color: black;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
